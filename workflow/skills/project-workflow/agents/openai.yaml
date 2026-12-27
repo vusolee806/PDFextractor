@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Workflow"
+  short_description: "Plan work, record evidence and track changes"
+  default_prompt: "Use $project-workflow to review project status and update the plan."
